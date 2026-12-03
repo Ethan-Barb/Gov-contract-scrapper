@@ -98,7 +98,7 @@ investing-intel/
 │       ├── form8k.py               # material events
 │       └── earnings.py             # earnings calendar
 ├── dashboard/
-│   └── app.py                      # Streamlit (single file)
+│   └── app.py                      # For deploying into a server
 ├── data/
 │   ├── watchlist.csv               # tickers + CIKs
 │   ├── portfolio.csv               # your holdings
