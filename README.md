@@ -50,22 +50,8 @@ Settings → Secrets and variables → Actions → New repository secret. Add:
 | `TELEGRAM_CHAT_ID` | From @userinfobot on Telegram |
 | `SEC_USER_AGENT` | Format: `YourName your@email.com` (SEC requires real contact) |
 
-### 3. Deploy the dashboard
 
-1. Go to https://share.streamlit.io
-2. Sign in with GitHub
-3. Click **New app**
-4. Pick your `investing-intel` repo
-5. Set **Main file path** to: `dashboard/app.py`
-6. Click **Advanced settings** → **Secrets** → paste:
-   ```
-   DASHBOARD_PASSWORD = "pick-a-password-you-remember"
-   ```
-7. Click **Deploy**
-
-After ~2 minutes you'll get a URL like `https://yourname-investing-intel.streamlit.app`
-
-### 4. Customize
+### 3. Customize
 
 - **`data/watchlist.csv`** — which tickers the SEC bots monitor (30 starter companies included)
 - **`data/portfolio.csv`** — your stock holdings (starts empty; edit with your real positions)
