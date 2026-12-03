@@ -152,14 +152,6 @@ To change: edit `.github/workflows/poll.yml`.
 
 **Telegram alerts** are exactly the same format you already know.
 
-**Dashboard tabs:**
-- 📊 **Overview** — top numbers + recent activity feed
-- 📋 **Alerts** — full history with filters
-- 🟢 **Insiders** — buy/sell charts per ticker
-- 📅 **Earnings** — beat rate per ticker, full history
-- 🏛️ **Contracts** — totals by company, all awards
-- 💼 **Portfolio** — your holdings with live prices
-
 ## Important notes
 
 **This is information, not advice.** Insider buying is interesting because executives have inside knowledge — but you can't legally trade on inside info, and even insiders are wrong constantly. Use these signals to research deeper, not as buy/sell triggers.
